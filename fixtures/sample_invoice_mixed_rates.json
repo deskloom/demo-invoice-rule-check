@@ -1,0 +1,12 @@
+{
+  "issuerName": "サンプル商店（架空）",
+  "registrationNumber": "T1234567890123",
+  "date": "2026-08-01",
+  "recipientName": "サンプル取引先株式会社（架空）",
+  "lines": [
+    { "description": "コーヒー豆 500g", "unitPrice": 106, "quantity": 1, "taxRate": 0.08, "isReducedRate": true },
+    { "description": "コーヒー豆 500g（2袋目）", "unitPrice": 106, "quantity": 1, "taxRate": 0.08, "isReducedRate": true },
+    { "description": "配送用ダンボール", "unitPrice": 333, "quantity": 1, "taxRate": 0.10, "isReducedRate": false },
+    { "description": "梱包資材", "unitPrice": 333, "quantity": 1, "taxRate": 0.10, "isReducedRate": false }
+  ]
+}

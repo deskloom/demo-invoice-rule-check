@@ -1,0 +1,13 @@
+{
+  "name": "demo-invoice-rule-check",
+  "version": "1.0.0",
+  "private": true,
+  "description": "適格請求書（インボイス）の記載要件チェック・消費税額計算サンプル（デモ・架空データ）",
+  "main": "src/runDemo.js",
+  "scripts": {
+    "start": "node src/runDemo.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
